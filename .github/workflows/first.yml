@@ -1,0 +1,17 @@
+name: First Project
+
+on: push
+
+jobs:
+    wish:
+        runs-on: ubuntu-latest
+
+        steps:
+           - name: Print Hello World
+             run : echo "Hello World"
+
+           - name: Print Date
+             run : echo $(date)
+
+           - name: Create Folder
+             run : mkdir Prachi
