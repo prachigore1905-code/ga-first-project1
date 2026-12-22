@@ -14,4 +14,4 @@ jobs:
              run : echo $(date)
 
            - name: Create Folder
-             run : mkdir Prachi
+             run : mkdir DevOps
